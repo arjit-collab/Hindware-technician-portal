@@ -1,5 +1,3 @@
-
-python
 import streamlit as st
 import pypdf
 import google.generativeai as genai
