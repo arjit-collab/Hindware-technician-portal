@@ -1,4 +1,4 @@
-Create a file named `app.py` on your computer and paste the following Python code inside:
+
 
 ```python
 import streamlit as st
